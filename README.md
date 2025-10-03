@@ -69,5 +69,10 @@ E ao final:
 ## ⚠️ Observações  
 - Caso haja `REDEFINES`, o campo é exibido mas não entra na string mock final.  
 - O programa suporta **alfanuméricos (X)** e **numéricos (9, S9, V9)**.  
-- Literais `VALUE` definidos no copybook são respeitados, quando presentes.  
+- Literais `VALUE` definidos no copybook são respeitados, quando presentes.
+
+## ⚠️ Limitações Conhecidas
+- Não interpreta OCCURS expandindo os mocks, apenas conta bytes. 
+- Não trata COMP, COMP-3 e outros tipos binários
+- Não gera estrutura hierárquica, apenas string linear 
 
